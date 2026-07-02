@@ -1,0 +1,23 @@
+{
+  "name": "person-manager-vue",
+  "version": "1.0.0",
+  "description": "",
+  "main": "vite.config.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/niufei009/niufeirepo.git"
+  },
+  "private": true,
+  "dependencies": {
+    "@vitejs/plugin-vue": "^6.0.7",
+    "axios": "^1.18.1",
+    "element-plus": "^2.14.2",
+    "vite": "^8.1.2",
+    "vue": "^3.5.39"
+  }
+}
